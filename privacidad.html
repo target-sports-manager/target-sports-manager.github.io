@@ -21,7 +21,7 @@
   .updated { color:var(--muted); margin:0 0 24px; }
   ul { padding-left:22px; }
   table { width:100%; border-collapse:collapse; margin:8px 0; font-size:.95rem; }
-  th, td { text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--line); }
+  th, td { text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
   .todo { background:var(--todo); padding:0 4px; border-radius:3px; }
   footer { border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
   footer div { max-width:820px; margin:0 auto; padding:16px; }
@@ -36,15 +36,15 @@
     <a class="brand" href="index.html">Target Sports Analysis</a>
     <a href="index.html">Inicio</a>
     <a href="privacidad.html">Privacidad</a>
-    <a href="cgu.html">Condiciones</a>
-    <a href="contact.html">Contacto</a>
-    <a href="mentions-legales.html">Aviso legal</a>
+    <a href="terminos.html">Condiciones</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="aviso-legal.html">Aviso legal</a>
   </nav>
 </header>
 
 <main>
   <h1>Política de privacidad</h1>
-  <p class="updated">Sport Manager: Athlete &amp; Coach · Última actualización: 7 de diciembre de 2026</p>
+  <p class="updated">Sport Manager: Athlete &amp; Coach · Última actualización: 8 de diciembre de 2026</p>
   <div class="lang"><a href="confidentialite.html">Français</a> <a href="privacy.html">English</a> <a href="privacidad.html" aria-current="page">Español</a></div>
 
   <p>Esta política explica qué datos personales se recogen cuando utiliza la aplicación <strong>Sport Manager: Athlete &amp; Coach</strong> y las aplicaciones que reúne (en adelante, «la Aplicación»), por qué se recogen y cuáles son sus derechos. Se aplica a las versiones Android (Google Play) e iOS (App Store), así como a este sitio web. En caso de discrepancia, prevalece la versión francesa de esta política.</p>
@@ -53,7 +53,7 @@
   <p>Target Sports Analysis – Rémi HUBERT, empresario individual<br>
   SIREN: 834 526 279<br>
   Dirección: 2 rue du Bocage, appartement 127, 22100 Taden, Francia<br>
-  Correo electrónico: <a href="mailto:target.analyse@gmail.com">target.analyse@gmail.com</a></p>
+  Correo electrónico: <a href="mailto:target.analyses@gmail.com">target.analyses@gmail.com</a></p>
 
   <h2>2. Datos recogidos</h2>
   <table>
@@ -62,10 +62,10 @@
     <tr><td>Contenidos deportivos</td><td>Vídeos de entrenamiento o de competición, fotos, notas y comentarios</td><td>Subidos por usted o por su entrenador o club</td></tr>
     <tr><td>Datos de rendimiento</td><td>Tiempos, velocidades, ángulos articulares, análisis técnicos y tácticos generados por la Aplicación</td><td>Calculados a partir de sus contenidos</td></tr>
     <tr><td>Dolor comunicado</td><td>Dolor o molestia comunicados por el deportista, anotados en el balance de la sesión</td><td>Introducido por el entrenador, a partir de lo que el deportista le dice</td></tr>
-    <tr><td>Compras</td><td>Tipo de suscripción o de compra, fecha, estado</td><td>Transmitidos por Google Play o Apple</td></tr>
+    <tr><td>Compras</td><td>Tipo de suscripción o de compra, fecha, estado</td><td>Transmitidos por Google Play, Apple o Stripe</td></tr>
     <tr><td>Datos técnicos</td><td>Registros técnicos necesarios para el funcionamiento del servicio (conexiones, errores del servidor)</td><td>Recogidos automáticamente por nuestro proveedor de alojamiento</td></tr>
   </table>
-  <p><strong>Pagos:</strong> los pagos se gestionan íntegramente a través de Google Play o del App Store. Nunca tenemos acceso a sus datos bancarios.</p>
+  <p><strong>Pagos:</strong> las compras realizadas en la Aplicación se gestionan íntegramente a través de Google Play o del App Store; los pagos con tarjeta en el sitio web los procesa <strong>Stripe</strong>. Nunca tenemos acceso a sus datos bancarios.</p>
   <p><strong>Cámara y fotos:</strong> la Aplicación solicita acceso a la cámara y a sus fotos únicamente para grabar o importar los vídeos que desea analizar. Puede retirar este permiso en cualquier momento en los ajustes de su teléfono.</p>
   <p><strong>Dolor comunicado (dato de salud):</strong> en Coach Manager, el entrenador puede anotar en el balance de la sesión un dolor comunicado por el deportista, para adaptar el entrenamiento. Esta información es un dato de salud. Solo la ven los entrenadores del deportista. Nunca se transmite al propio deportista, a sus padres, a los demás módulos de la Aplicación ni a terceros. No se guarda en la Aplicación ningún documento médico (certificado, informe, receta).</p>
   <p>No recogemos su ubicación ni sus contactos. Aparte del dolor comunicado descrito arriba, no recogemos ningún otro dato de salud (frecuencia cardíaca, datos médicos).</p>
@@ -94,7 +94,8 @@
     <li>en el caso del dolor comunicado: únicamente los entrenadores del deportista;</li>
     <li>los entrenadores o clubes con los que usted decida compartir sus análisis;</li>
     <li>nuestros proveedores técnicos, únicamente para que el servicio funcione: <strong>Supabase</strong> (Supabase Inc.), que aloja las cuentas, los vídeos y los análisis; <strong>Vercel</strong> (Vercel Inc.), que aloja la aplicación web; <strong>Brevo</strong> (Sendinblue SAS), que envía los correos del servicio;</li>
-    <li>Google y Apple, para la distribución de la Aplicación y la gestión de los pagos.</li>
+    <li>Google y Apple, para la distribución de la Aplicación y la gestión de los pagos realizados en la Aplicación;</li>
+    <li><strong>Stripe</strong>, para los pagos con tarjeta en el sitio web.</li>
   </ul>
 
   <h2>6. Transferencias fuera de la Unión Europea</h2>
@@ -112,16 +113,16 @@
   <p>Los datos se transmiten cifrados (HTTPS) y el acceso a los vídeos está limitado a su propietario y a las personas con las que los comparte.</p>
 
   <h2>9. Sus derechos</h2>
-  <p>Puede en cualquier momento acceder a sus datos, rectificarlos, suprimirlos, solicitar una copia (portabilidad), oponerse a su tratamiento o limitar su uso, y retirar su consentimiento. Escríbanos a <a href="mailto:target.analyse@gmail.com">target.analyse@gmail.com</a>; respondemos en el plazo de un mes.</p>
+  <p>Puede en cualquier momento acceder a sus datos, rectificarlos, suprimirlos, solicitar una copia (portabilidad), oponerse a su tratamiento o limitar su uso, y retirar su consentimiento. Escríbanos a <a href="mailto:target.analyses@gmail.com">target.analyses@gmail.com</a>; respondemos en el plazo de un mes.</p>
   <p>Si considera que no se respetan sus derechos, puede presentar una reclamación ante la CNIL (autoridad francesa de protección de datos): <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">www.cnil.fr/fr/plaintes</a>, o ante la autoridad de protección de datos de su país.</p>
 
   <h2 id="eliminacion">10. Eliminar su cuenta</h2>
   <p>Puede eliminar su cuenta y todos los datos asociados:</p>
   <ul>
     <li>desde la Aplicación: en los <strong>ajustes</strong> de la Aplicación, opción «Eliminar mi cuenta»;</li>
-    <li>o escribiendo a <a href="mailto:target.analyse@gmail.com">target.analyse@gmail.com</a> desde la dirección de correo de su cuenta, con el asunto «Eliminación de cuenta».</li>
+    <li>o escribiendo a <a href="mailto:target.analyses@gmail.com">target.analyses@gmail.com</a> desde la dirección de correo de su cuenta, con el asunto «Eliminación de cuenta».</li>
   </ul>
-  <p>La eliminación es efectiva en un plazo de 30 días. Solo se conservan los datos de facturación durante el plazo legal. Desinstalar la Aplicación de su teléfono no elimina su cuenta. Recuerde también cancelar su suscripción desde Google Play o el App Store.</p>
+  <p>La eliminación es efectiva en un plazo de 30 días. Solo se conservan los datos de facturación durante el plazo legal. Desinstalar la Aplicación de su teléfono no elimina su cuenta. Recuerde también cancelar su suscripción desde Google Play, el App Store o el espacio «Gestionar mi suscripción» del sitio web.</p>
 
   <h2>11. Cookies</h2>
   <p>Este sitio web y la Aplicación no utilizan cookies publicitarias, ni herramientas de medición de audiencia, ni herramientas de seguimiento.</p>
@@ -130,6 +131,6 @@
   <p>Esta política puede cambiar. En caso de un cambio importante, se le informará en la Aplicación o por correo electrónico. La fecha de la última actualización figura al principio de esta página.</p>
 </main>
 
-<footer><div>© 2026 Target Sports Analysis · <a href="cgu.html">Condiciones</a> · <a href="mentions-legales.html">Aviso legal</a> · <a href="contact.html">Contacto</a></div></footer>
+<footer><div>© 2026 Target Sports Analysis · <a href="terminos.html">Condiciones</a> · <a href="contacto.html">Contacto</a> · <a href="aviso-legal.html">Aviso legal</a></div></footer>
 </body>
 </html>
